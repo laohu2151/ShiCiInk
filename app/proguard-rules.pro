@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-dontwarn kotlinx.serialization.**
+-keepclassmembers class com.laohu2151.shici.data.** { *; }
